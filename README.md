@@ -59,7 +59,7 @@ Menggunakan 5 buku sastra Indonesia:
 
 ## Cara Menjalankan
 
-1. Masuk ke direktori Pertemuan11:
+1. Masuk ke direktori projek:
 ```bash
 cd {nama_folder}
 ```
